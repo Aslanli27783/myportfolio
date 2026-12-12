@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111323">
+  <meta name="description" content="The portfolio and interactive adventurer profile of Turkan Aslanli.">
+  <title>Home | Turkan Aslanli</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <nav class="navigation shell" aria-label="Main navigation">
+      <a class="wordmark" href="index.html"><span class="wordmark-mark" aria-hidden="true">T</span> TURKAN<span class="wordmark-accent">.GG</span></a>
+      <div class="nav-links">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+      </div>
+      <div class="nav-actions">
+        <div class="xp-badge" aria-live="polite">
+          <span class="xp-spark" aria-hidden="true">✦</span>
+          <span><strong data-level>Explorer Lv. 1</strong><small><span data-xp>0</span> XP</small>
+            <span class="xp-track" role="progressbar" aria-label="XP progress to next level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-xp-fill></span></span>
+          </span>
+        </div>
+        <button class="view-toggle" type="button" data-view-toggle aria-pressed="false">Standard View</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="hero-grid" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PLAYER PROFILE <span class="eyebrow-divider">/</span> PORTFOLIO</p>
+        <h1 id="hero-title">A new quest<br>begins <span class="gradient-text">here.</span></h1>
+        <p class="hero-intro">[REPLACE WITH MY BIO]</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="projects.html">Explore projects <span aria-hidden="true">↗</span></a>
+          <a class="button button-secondary" href="about.html">View my skill tree <span aria-hidden="true">⌁</span></a>
+        </div>
+        <div class="hero-footnote"><span aria-hidden="true">⌘</span> Curious mind. Work in progress. Your next click earns XP.</div>
+      </div>
+
+      <aside class="character-card panel" aria-labelledby="character-heading">
+        <div class="card-topline"><span class="panel-label">CHARACTER PROFILE</span><span class="rank-pill">PLAYER 01</span></div>
+        <div class="portrait-frame">
+          <div class="portrait-placeholder" data-portrait-fallback aria-hidden="true">
+            <span class="portrait-orbit orbit-one"></span><span class="portrait-orbit orbit-two"></span>
+            <span class="portrait-initials">TA</span><span class="portrait-caption">PHOTO SLOT / SOON</span>
+          </div>
+          <img class="profile-photo" src="assets/images/profile.jpg" alt="Portrait of Turkan Aslanli" data-profile-photo>
+          <span class="portrait-level" aria-label="Explorer level"><span aria-hidden="true">✦</span> LV <span data-level-number>1</span></span>
+        </div>
+        <h2 id="character-heading">Turkan Aslanli</h2>
+        <p class="character-role">Curious learner <span aria-hidden="true">·</span> Building my next level</p>
+        <div class="stats-heading"><span>CHARACTER STATS</span><span>+ CLICK TO INSPECT</span></div>
+        <div class="stat-list">
+          <button class="stat-node" type="button" data-stat="curiosity" aria-expanded="false">
+            <span class="stat-icon" aria-hidden="true">✧</span><span class="stat-main"><strong>Curiosity</strong><span>Always learning</span></span><span class="stat-value">01</span>
+            <span class="stat-detail" hidden>My learning interests and strengths: [REPLACE WITH MY DETAILS]</span>
+          </button>
+          <button class="stat-node" type="button" data-stat="craft" aria-expanded="false">
+            <span class="stat-icon" aria-hidden="true">⌘</span><span class="stat-main"><strong>Craft</strong><span>Skills & tools</span></span><span class="stat-value">??</span>
+            <span class="stat-detail" hidden>Skills, programming languages, and tools: [REPLACE WITH MY DETAILS]</span>
+          </button>
+          <button class="stat-node" type="button" data-stat="milestones" aria-expanded="false">
+            <span class="stat-icon" aria-hidden="true">⌖</span><span class="stat-main"><strong>Milestones</strong><span>Qualifications</span></span><span class="stat-value">??</span>
+            <span class="stat-detail" hidden>Qualifications, certificates, and achievements: [REPLACE WITH MY DETAILS]</span>
+          </button>
+        </div>
+      </aside>
+    </section>
+
+    <section class="home-note panel" aria-label="Portfolio note">
+      <span class="note-icon" aria-hidden="true">✦</span>
+      <p><strong>Welcome to my world.</strong> This portfolio is a living save file—more quests and details will appear as I progress.</p>
+      <a href="about.html">See the log <span aria-hidden="true">→</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <a class="wordmark footer-mark" href="index.html"><span class="wordmark-mark" aria-hidden="true">T</span> TURKAN<span class="wordmark-accent">.GG</span></a>
+    <p>Made with curiosity <span aria-hidden="true">✦</span> <span data-year>2026</span></p>
+    <a href="projects.html">Continue exploring ↑</a>
+  </footer>
+</body>
+</html>
