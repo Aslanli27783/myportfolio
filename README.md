@@ -2,7 +2,8 @@
 
 A personal portfolio with an original RPG-inspired interface. The site is built with HTML, CSS, and vanilla JavaScript; it needs no framework, build step, or package installation.
 
-**Live site:** [https://aslanli27783.github.io](https://aslanli27783.github.io)
+**Repository:** [Aslanli27783/myportfolio](https://github.com/Aslanli27783/myportfolio)  
+**Live site (GitHub Pages):** [https://aslanli27783.github.io/myportfolio/](https://aslanli27783.github.io/myportfolio/)
 
 ## Pages and files
 
