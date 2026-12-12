@@ -11,29 +11,35 @@ A personal portfolio with an original RPG-inspired interface. The site is built 
 ├── index.html              # Home, character portrait, and interactive stats
 ├── about.html              # Skill tree and quest log
 ├── projects.html           # Project mission cards and detail modal
+├── game.html               # Portfolio-themed memory matching game
+├── adventure.html          # Side-scrolling portfolio adventure
 ├── README.md
 ├── css/
-│   └── style.css           # Shared responsive theme and standard-view styles
+│   ├── style.css           # Shared responsive theme and standard-view styles
+│   └── adventure.css       # Portfolio adventure world and controls
 ├── js/
 │   └── main.js             # XP, level, skill, view-toggle, and modal interactions
 └── assets/
     └── images/
-        ├── profile.jpg     # Add your portrait here; a fallback is shown until then
-        ├── project1.png    # Replace with your Project 1 screenshot
-        ├── project2.png    # Replace with your Hour of Code screenshot
-        └── project3.png    # Replace with your Robotics screenshot
+        ├── profile.jpg     # Profile photo
+        ├── project1.png    # NOT Gate project photo
+        ├── project2.png    # Hour of Code presentation photo
+        ├── project3.png    # Robotics track photo
+        └── robotics-course.png # Second robotics course photo
 ```
 
 ## Gamified features
 
-- The visitor earns XP for exploring each page, opening character stats and skill nodes, and inspecting project missions.
+- The visitor earns XP for exploring pages, opening character stats and skill nodes, inspecting project details, and matching memory-game pairs.
 - Explorer levels advance every 100 XP. Progress, unlocked rewards, and the selected view are stored in the browser's `localStorage`.
 - The Standard View toggle switches to a calmer, light portfolio presentation; Gamified View restores the RPG theme.
 - Project cards open accessible detail dialogs. Skills and stats expand inline.
+- Each project card links to its corresponding YouTube video.
+- The Play area offers two games: a responsive memory match with eight portfolio-themed pairs, moves, timer, progress, and XP rewards; and a side-scrolling portfolio adventure with keyboard/touch controls, checkpoints, and collectible crystals.
 
 ## Personalize
 
-Replace bracketed prompts such as `[REPLACE WITH MY BIO]`, `[REPLACE WITH MY DETAILS]`, and `[REPLACE WITH MY PROJECT DESCRIPTION]` with your own information. Add your portrait as `assets/images/profile.jpg` and replace the three project images with your screenshots. Update project titles, summaries, and tech tags in `projects.html` as needed.
+The profile image is `assets/images/profile.jpg` and is used on the home page. Your biography, education, achievements, skills, languages, and project summaries are in the HTML pages and can be updated as your experience grows.
 
 ## Run and publish
 

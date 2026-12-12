@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f6">
+  <meta name="description" content="Explore Turkan Aslanli's portfolio adventure, collect crystals, and discover her story at interactive checkpoints.">
+  <title>Portfolio Adventure | Turkan Aslanli</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/adventure.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="adventure">
+  <header class="site-header">
+    <nav class="navigation shell" aria-label="Main navigation">
+      <a class="wordmark" href="index.html"><span class="wordmark-mark" aria-hidden="true">T</span> Turkan Aslanli</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="game.html" aria-current="page">Play</a>
+      </div>
+      <div class="nav-actions">
+        <div class="xp-badge" aria-live="polite">
+          <span class="xp-spark" aria-hidden="true">&#10022;</span>
+          <span><strong data-level>Explorer Lv. 1</strong><small><span data-xp>0</span> XP</small>
+            <span class="xp-track" role="progressbar" aria-label="XP progress to next level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-xp-fill></span></span>
+          </span>
+        </div>
+        <button class="view-toggle" type="button" data-view-toggle aria-pressed="false">Standard View</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell page-main game-page adventure-page">
+    <section class="page-heading game-heading" aria-labelledby="adventure-title">
+      <p class="eyebrow"><span class="eyebrow-icon" aria-hidden="true">&#10035;</span> PORTFOLIO ADVENTURE <span class="eyebrow-divider">/</span> INTERACTIVE WORLD</p>
+      <h1 id="adventure-title">Walk through my <span class="gradient-text">story.</span></h1>
+      <p>Move through the world, find each checkpoint, and discover my education, achievements, skills, and projects.</p>
+    </section>
+
+    <nav class="game-switcher" aria-label="Choose a game">
+      <a class="game-choice" href="game.html"><span>01</span><strong>Memory Match</strong><small>Flip cards and match my portfolio details</small></a>
+      <a class="game-choice is-current" href="adventure.html" aria-current="page"><span>02</span><strong>Portfolio Adventure</strong><small>Walk, jump, and explore checkpoints</small></a>
+    </nav>
+
+    <section class="game-cabinet" data-adventure-game aria-label="Interactive portfolio adventure">
+      <div class="game-hud">
+        <span class="game-hud-label"><span class="game-led" aria-hidden="true"></span> TURKAN'S WORLD</span>
+        <span class="game-stage-name" data-game-title>QUEST READY</span>
+        <div class="game-progress" role="progressbar" aria-label="Journey progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span data-game-progress></span>
+        </div>
+      </div>
+
+      <div class="game-stage" data-game-stage tabindex="0" aria-label="Game world. Use left and right arrow keys to move, space or up arrow to jump, and E to interact.">
+        <div class="game-world" data-game-world>
+          <span class="game-sun" aria-hidden="true"></span>
+          <span class="game-cloud cloud-one" aria-hidden="true"></span>
+          <span class="game-cloud cloud-two" aria-hidden="true"></span>
+          <span class="game-cloud cloud-three" aria-hidden="true"></span>
+          <span class="game-landscape landscape-back" aria-hidden="true"></span>
+          <span class="game-landscape landscape-front" aria-hidden="true"></span>
+          <span class="game-ground" aria-hidden="true"></span>
+
+          <span class="game-crystal" data-game-crystal style="--world-x: 610px" aria-hidden="true">&#10022;</span>
+          <span class="game-crystal crystal-purple" data-game-crystal style="--world-x: 1160px" aria-hidden="true">&#10022;</span>
+          <span class="game-crystal" data-game-crystal style="--world-x: 1710px" aria-hidden="true">&#10022;</span>
+          <span class="game-crystal crystal-purple" data-game-crystal style="--world-x: 2260px" aria-hidden="true">&#10022;</span>
+          <span class="game-crystal" data-game-crystal style="--world-x: 2810px" aria-hidden="true">&#10022;</span>
+
+          <article class="game-landmark landmark-home" data-game-landmark="profile" style="--world-x: 260px">
+            <div class="game-landmark-art" aria-hidden="true"><span>HELLO!</span></div>
+            <button type="button" class="game-checkpoint" data-game-checkpoint="profile" aria-label="Discover: Meet Turkan">
+              <span>01</span><strong>MEET TURKAN</strong><small>PRESS E</small>
+            </button>
+          </article>
+          <article class="game-landmark landmark-ada" data-game-landmark="education" style="--world-x: 790px">
+            <div class="game-landmark-art" aria-hidden="true"><span>ADA</span></div>
+            <button type="button" class="game-checkpoint" data-game-checkpoint="education" aria-label="Discover: Education">
+              <span>02</span><strong>EDUCATION</strong><small>PRESS E</small>
+            </button>
+          </article>
+          <article class="game-landmark landmark-awards" data-game-landmark="scores" style="--world-x: 1320px">
+            <div class="game-landmark-art" aria-hidden="true"><span>&#9733;</span></div>
+            <button type="button" class="game-checkpoint" data-game-checkpoint="scores" aria-label="Discover: Test scores">
+              <span>03</span><strong>ACHIEVEMENTS</strong><small>PRESS E</small>
+            </button>
+          </article>
+          <article class="game-landmark landmark-skills" data-game-landmark="skills" style="--world-x: 1850px">
+            <div class="game-landmark-art" aria-hidden="true"><span>&#8984;</span></div>
+            <button type="button" class="game-checkpoint" data-game-checkpoint="skills" aria-label="Discover: Skills and languages">
+              <span>04</span><strong>SKILL GROVE</strong><small>PRESS E</small>
+            </button>
+          </article>
+          <article class="game-landmark landmark-projects" data-game-landmark="projects" style="--world-x: 2380px">
+            <div class="game-landmark-art" aria-hidden="true"><span>LAB</span></div>
+            <button type="button" class="game-checkpoint" data-game-checkpoint="projects" aria-label="Discover: Projects">
+              <span>05</span><strong>PROJECT LAB</strong><small>PRESS E</small>
+            </button>
+          </article>
+          <article class="game-landmark landmark-future" data-game-landmark="future" style="--world-x: 2910px">
+            <div class="game-landmark-art" aria-hidden="true"><span>&#8599;</span></div>
+            <button type="button" class="game-checkpoint" data-game-checkpoint="future" aria-label="Discover: What's next">
+              <span>06</span><strong>NEXT QUEST</strong><small>PRESS E</small>
+            </button>
+          </article>
+
+          <div class="game-player" data-game-player role="img" aria-label="Turkan, the player character">
+            <span class="player-spark" aria-hidden="true">&#10022;</span>
+            <span class="player-portrait"><img src="assets/images/profile.jpg" alt=""></span>
+            <span class="player-body" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="game-start-screen" data-game-start-screen>
+          <div class="game-start-card">
+            <span class="game-start-icon" aria-hidden="true">&#10022;</span>
+            <p class="game-start-kicker">A LITTLE ADVENTURE</p>
+            <h2>Ready to explore?</h2>
+            <p>Walk, jump, and stop at the glowing signs to open each part of my portfolio.</p>
+            <button class="button button-primary" type="button" data-game-start>Start the game <span aria-hidden="true">&#9654;</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="game-controls" aria-label="Game controls">
+        <button class="game-pad-button" type="button" data-game-move="left" aria-label="Move left">&#8592;</button>
+        <button class="game-pad-button game-jump-button" type="button" data-game-jump aria-label="Jump">&#8593; <span>JUMP</span></button>
+        <button class="game-pad-button" type="button" data-game-move="right" aria-label="Move right">&#8594;</button>
+        <span class="game-control-hint">Left / right or A / D to move <span aria-hidden="true">&middot;</span> Space / up to jump <span aria-hidden="true">&middot;</span> E to explore</span>
+        <button class="game-interact-button" type="button" data-game-interact disabled>Explore checkpoint</button>
+      </div>
+
+      <p class="game-status" data-game-status aria-live="polite">Start the game, then use the keys or buttons to move.</p>
+      <section class="game-discovery" data-game-discovery aria-label="Checkpoint details" aria-live="polite" hidden></section>
+    </section>
+  </main>
+
+  <template data-game-content="profile">
+    <article class="game-discovery-card">
+      <button class="game-card-close" type="button" data-game-close aria-label="Close checkpoint details">&times;</button>
+      <p class="game-card-kicker">CHECKPOINT 01 <span>&#10022;</span> PLAYER PROFILE</p>
+      <h2>Hi, I'm Turkan.</h2>
+      <p>I'm an Information Technology student at ADA University with a strong interest in technology, digital innovation, and personal development. I'm motivated to keep learning and build practical experience.</p>
+      <a class="game-card-link" href="about.html">Read my full profile <span aria-hidden="true">&#8599;</span></a>
+    </article>
+  </template>
+
+  <template data-game-content="education">
+    <article class="game-discovery-card">
+      <button class="game-card-close" type="button" data-game-close aria-label="Close checkpoint details">&times;</button>
+      <p class="game-card-kicker">CHECKPOINT 02 <span>&#10022;</span> EDUCATION</p>
+      <h2>Where I'm learning.</h2>
+      <div class="game-detail-grid">
+        <div><span>NOW</span><h3>ADA University</h3><p>Bachelor's Degree in Information Technology &middot; Currently studying</p></div>
+        <div><span>COMPLETED</span><h3>Secondary School No. 308</h3><p>High school graduate</p></div>
+      </div>
+    </article>
+  </template>
+
+  <template data-game-content="scores">
+    <article class="game-discovery-card">
+      <button class="game-card-close" type="button" data-game-close aria-label="Close checkpoint details">&times;</button>
+      <p class="game-card-kicker">CHECKPOINT 03 <span>&#10022;</span> ACADEMIC ACHIEVEMENTS</p>
+      <h2>Milestones I've reached.</h2>
+      <div class="game-score-grid">
+        <div class="game-score-card"><span>SAT &middot; DECEMBER 6, 2025</span><strong>1490</strong><small>Latest score</small></div>
+        <div class="game-score-card score-card-purple"><span>PREVIOUS SAT</span><strong>1450</strong><small>Previous score</small></div>
+        <div class="game-score-card score-card-blue"><span>DUOLINGO ENGLISH TEST</span><strong>115</strong><small>Test score</small></div>
+      </div>
+    </article>
+  </template>
+
+  <template data-game-content="skills">
+    <article class="game-discovery-card">
+      <button class="game-card-close" type="button" data-game-close aria-label="Close checkpoint details">&times;</button>
+      <p class="game-card-kicker">CHECKPOINT 04 <span>&#10022;</span> SKILLS &amp; LANGUAGES</p>
+      <h2>What I bring along.</h2>
+      <div class="game-detail-grid">
+        <div><span>STRENGTHS</span><p>Communication &middot; Teamwork &middot; Problem-solving &middot; Time management &middot; Computer literacy &middot; Adaptability &middot; Quick learning</p></div>
+        <div><span>LANGUAGES</span><p>Azerbaijani (native), English, Russian, and Turkish.</p></div>
+      </div>
+    </article>
+  </template>
+
+  <template data-game-content="projects">
+    <article class="game-discovery-card">
+      <button class="game-card-close" type="button" data-game-close aria-label="Close checkpoint details">&times;</button>
+      <p class="game-card-kicker">CHECKPOINT 05 <span>&#10022;</span> PROJECT LAB</p>
+      <h2>Learning by making.</h2>
+      <div class="game-project-row">
+        <article class="game-project-card"><img src="assets/images/project1.png" alt="NOT Gate circuit project"><div><span>01 / DIGITAL LOGIC</span><h3>NOT Gate</h3></div></article>
+        <article class="game-project-card"><img src="assets/images/project2.png" alt="Hour of Code classroom presentation"><div><span>02 / CODING</span><h3>Hour of Code</h3></div></article>
+        <article class="game-project-card"><img src="assets/images/project3.png" alt="Robot on a taped course"><div><span>03 / ROBOTICS</span><h3>Robotics</h3></div></article>
+      </div>
+      <a class="game-card-link" href="projects.html">Inspect all projects <span aria-hidden="true">&#8599;</span></a>
+    </article>
+  </template>
+
+  <template data-game-content="future">
+    <article class="game-discovery-card">
+      <button class="game-card-close" type="button" data-game-close aria-label="Close checkpoint details">&times;</button>
+      <p class="game-card-kicker">CHECKPOINT 06 <span>&#10022;</span> NEXT QUEST</p>
+      <h2>Still curious. Still growing.</h2>
+      <p>I'm looking for volunteer opportunities where I can contribute, build practical skills, and gain professional experience.</p>
+      <a class="game-card-link" href="about.html">Continue exploring my portfolio <span aria-hidden="true">&#8599;</span></a>
+    </article>
+  </template>
+
+  <footer class="site-footer shell">
+    <a class="wordmark footer-mark" href="index.html"><span class="wordmark-mark" aria-hidden="true">T</span> Turkan Aslanli</a>
+    <p>Information Technology student at ADA University <span aria-hidden="true">&middot;</span> <span data-year>2026</span></p>
+    <a href="projects.html">View projects &#8593;</a>
+  </footer>
+</body>
+</html>

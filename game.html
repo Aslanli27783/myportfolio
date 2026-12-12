@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f6">
+  <meta name="description" content="Play a pink-themed memory matching game featuring Turkan Aslanli's education, achievements, skills, and projects.">
+  <title>Play | Turkan Aslanli</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="game">
+  <header class="site-header">
+    <nav class="navigation shell" aria-label="Main navigation">
+      <a class="wordmark" href="index.html"><span class="wordmark-mark" aria-hidden="true">T</span> Turkan Aslanli</a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="game.html" aria-current="page">Play</a>
+      </div>
+      <div class="nav-actions">
+        <div class="xp-badge" aria-live="polite">
+          <span class="xp-spark" aria-hidden="true">✦</span>
+          <span><strong data-level>Explorer Lv. 1</strong><small><span data-xp>0</span> XP</small>
+            <span class="xp-track" role="progressbar" aria-label="XP progress to next level" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span data-xp-fill></span></span>
+          </span>
+        </div>
+        <button class="view-toggle" type="button" data-view-toggle aria-pressed="false">Standard View</button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell page-main game-page">
+    <section class="page-heading game-heading" aria-labelledby="game-title">
+      <p class="eyebrow"><span class="eyebrow-icon" aria-hidden="true">✳</span> PORTFOLIO MEMORY MATCH <span class="eyebrow-divider">/</span> PLAY A ROUND</p>
+      <h1 id="game-title">Match a few pieces of my <span class="gradient-text">story.</span></h1>
+      <p>Find all eight pairs. Flip two cards at a time and see how many portfolio details you remember.</p>
+    </section>
+
+    <nav class="game-switcher" aria-label="Choose a game">
+      <a class="game-choice is-current" href="game.html" aria-current="page"><span>01</span><strong>Memory Match</strong><small>Flip cards and match my portfolio details</small></a>
+      <a class="game-choice" href="adventure.html"><span>02</span><strong>Portfolio Adventure</strong><small>Walk, jump, and explore checkpoints</small></a>
+    </nav>
+
+    <section class="memory-game" data-memory-game aria-labelledby="memory-heading">
+      <div class="memory-game-top">
+        <div class="memory-intro">
+          <p class="memory-kicker">A LITTLE BRAIN BREAK <span aria-hidden="true">✦</span></p>
+          <h2 id="memory-heading">Can you match them all?</h2>
+          <p>Choose two cards. Matching cards stay open; mismatched cards turn back over.</p>
+        </div>
+        <dl class="memory-stats" aria-label="Game stats">
+          <div><dt>Moves</dt><dd data-memory-moves>0</dd></div>
+          <div><dt>Pairs</dt><dd><span data-memory-pairs>0</span> / 8</dd></div>
+          <div><dt>Time</dt><dd data-memory-time>00:00</dd></div>
+        </dl>
+      </div>
+
+      <div class="memory-progress" data-memory-progress role="progressbar" aria-label="Matched pairs" aria-valuemin="0" aria-valuemax="8" aria-valuenow="0">
+        <span data-memory-progress-fill></span>
+      </div>
+      <p class="memory-status" data-memory-status aria-live="polite">Find the matching pairs to complete the game.</p>
+
+      <div class="memory-board" data-memory-board role="group" aria-label="Sixteen face-down memory cards">
+        <button class="memory-card" type="button" data-memory-card data-pair="ada" data-memory-label="ADA University" aria-label="Hidden memory card 1" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">ADA</span><span class="memory-label">ADA University</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="ada" data-memory-label="ADA University" aria-label="Hidden memory card 2" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">ADA</span><span class="memory-label">ADA University</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="sat-current" data-memory-label="SAT 1490" aria-label="Hidden memory card 3" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">1490</span><span class="memory-label">SAT</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="sat-current" data-memory-label="SAT 1490" aria-label="Hidden memory card 4" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">1490</span><span class="memory-label">SAT</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="sat-previous" data-memory-label="Previous SAT 1450" aria-label="Hidden memory card 5" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">1450</span><span class="memory-label">Previous SAT</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="sat-previous" data-memory-label="Previous SAT 1450" aria-label="Hidden memory card 6" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">1450</span><span class="memory-label">Previous SAT</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="duolingo" data-memory-label="Duolingo English Test 115" aria-label="Hidden memory card 7" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">115</span><span class="memory-label">Duolingo English Test</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="duolingo" data-memory-label="Duolingo English Test 115" aria-label="Hidden memory card 8" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">115</span><span class="memory-label">Duolingo English Test</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="not-gate" data-memory-label="NOT Gate" aria-label="Hidden memory card 9" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">¬</span><span class="memory-label">NOT Gate</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="not-gate" data-memory-label="NOT Gate" aria-label="Hidden memory card 10" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">¬</span><span class="memory-label">NOT Gate</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="hour-of-code" data-memory-label="Hour of Code" aria-label="Hidden memory card 11" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">&lt;/&gt;</span><span class="memory-label">Hour of Code</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="hour-of-code" data-memory-label="Hour of Code" aria-label="Hidden memory card 12" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">&lt;/&gt;</span><span class="memory-label">Hour of Code</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="robotics" data-memory-label="Robotics" aria-label="Hidden memory card 13" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">⌘</span><span class="memory-label">Robotics</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="robotics" data-memory-label="Robotics" aria-label="Hidden memory card 14" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">⌘</span><span class="memory-label">Robotics</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="teamwork" data-memory-label="Teamwork" aria-label="Hidden memory card 15" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">✧</span><span class="memory-label">Teamwork</span></span></span></button>
+        <button class="memory-card" type="button" data-memory-card data-pair="teamwork" data-memory-label="Teamwork" aria-label="Hidden memory card 16" aria-pressed="false"><span class="memory-card-inner"><span class="memory-card-side memory-card-back" aria-hidden="true">✦</span><span class="memory-card-side memory-card-face" aria-hidden="true"><span class="memory-symbol">✧</span><span class="memory-label">Teamwork</span></span></span></button>
+      </div>
+
+      <div class="memory-footer">
+        <p>Matched pairs earn XP <span aria-hidden="true">✦</span></p>
+        <button class="button button-secondary memory-restart" type="button" data-memory-restart>Shuffle &amp; restart <span aria-hidden="true">↻</span></button>
+      </div>
+      <p class="memory-win" data-memory-win role="status" hidden>All pairs matched! Great memory.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <a class="wordmark footer-mark" href="index.html"><span class="wordmark-mark" aria-hidden="true">T</span> Turkan Aslanli</a>
+    <p>Information Technology student at ADA University <span aria-hidden="true">·</span> <span data-year>2026</span></p>
+    <a href="projects.html">View projects ↑</a>
+  </footer>
+</body>
+</html>
